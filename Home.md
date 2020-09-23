@@ -4,5 +4,5 @@ This is hopefully going to document the steps needed to produce a cpu emulator, 
 
 There's a few pieces:
 
-1. CPU
-2. Memory
+1. [CPU](https://github.com/nmunro/cpu/wiki/CPU)
+2. [Memory](https://github.com/nmunro/cpu/wiki/Memory)
