@@ -5,7 +5,7 @@ Memory (or ram (random access memory)) is how computers store temporary data out
 Ram can be thought of as a 2d array, of n*16 places (where n is some value you choose), below is an example of what ram might look like in a 16*16 2d array (creating a ram capacity of 256 bytes).
 
 .-----------------------------------------------------------------------------------.
-|                                 Memory: 256 bytes                                 |
+|-------------------------------- Memory: 256 bytes --------------------------------|
 +--------+----+----+----+----+----+----+----+----+----+----+----+---+---+---+---+---+
 | Offset | 0  | 1  | 2  | 3  | 4  | 5  | 6  | 7  | 8  | 9  | A  | B | C | D | E | F |
 +--------+----+----+----+----+----+----+----+----+----+----+----+---+---+---+---+---+
