@@ -6,3 +6,4 @@ There's a few pieces:
 
 1. [CPU](https://github.com/nmunro/cpu/wiki/CPU)
 2. [Memory](https://github.com/nmunro/cpu/wiki/Memory)
+3. [Instruction Set](https://github.com/nmunro/cpu/wiki/Instruction-Set)
